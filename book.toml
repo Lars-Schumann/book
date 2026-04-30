@@ -9,9 +9,30 @@ authors = ["Steve Klabnik", "Carol Nichols", "Chris Krycho", "Contributions from
 additional-css = ["ferris.css", "theme/2018-edition.css", "theme/semantic-notes.css", "theme/listing.css"]
 additional-js = ["ferris.js"]
 git-repository-url = "https://github.com/rust-lang/book"
+site-url = "https://doc.rust-lang.org/book/"
 
 [output.html.search]
 use-boolean-and = true
+
+#[output.pandoc.profile.pdf]
+#output-file = "output.pdf"
+#pdf-engine = "xelatex"
+#to = "latex"
+#highlight-style = "tango"
+
+[output.pandoc.profile.latex]
+output-file = "output.tex"
+to = "latex"
+highlight-style = "tango"
+
+#[output.pandoc.profile.pdf.variables]
+#mainfont = "DejaVu Serif"
+#sansfont = "DejaVu Sans"
+#monofont = "DejaVu Sans Mono"
+#mainfontfallback = ["Noto Serif", "Noto Color Emoji"]
+#sansfontfallback = ["Noto Sans", "Noto Color Emoji"]
+#monofontfallback = ["Noto Sans Mono", "Noto Color Emoji"]
+
 
 [output.html.redirect]
 "ch17-00-oop.html" = "ch18-00-oop.html"
